@@ -7,8 +7,9 @@ Redux allows time travel and replay. Using Redux Chrome tools, it's very easy to
 However, there is an issue when using React Router, in that that view will not update as the visitor moves from page to page. We want Redux and the Router to be in sync. If we replay, we want the state and the view to update.
 
 ## Why TrippleR
-Because I wanted to create a solution that combines the three R's.
+Because I wanted to create a solution that combines the three R's. As I was drinking when I came up with the idea, it appeared to be a good idea at the time.
 
+* Drinking a beer whilst 
 * React
 * React-Router
 * Redux
