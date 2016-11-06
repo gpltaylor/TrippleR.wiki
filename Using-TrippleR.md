@@ -2,6 +2,9 @@ This guide will show you how to install and use TrippleR to manage navigation an
 
 A full working demo can be found in the "examples" folder of the main project.
 
+## Youtube Tutorial
+[Youtube - Setting up TrippleR](https://www.youtube.com/watch?v=1AfqamagX88&index=1&list=PL8vZpHuqa_hMvnPxFoY2RzYYU88DJELLN)
+
 ## Create React App
 We are going to use the React bootstrap/seed scripts to create a new application as this is the simplest way to get started.
 
